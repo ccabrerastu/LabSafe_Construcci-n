@@ -1,0 +1,6 @@
+.env
+vendor/
+# Archivos temporales o de sistema
+*.log
+.DS_Store
+thumbs.db

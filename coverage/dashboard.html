@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for C:\Users\kbrera\Documents\labsafe\model</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="_css/bootstrap.min.css?v=11.0.9" rel="stylesheet" type="text/css">
+  <link href="_css/nv.d3.min.css?v=11.0.9" rel="stylesheet" type="text/css">
+  <link href="_css/style.css?v=11.0.9" rel="stylesheet" type="text/css">
+  <link href="_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="index.html">C:\Users\kbrera\Documents\labsafe\model</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="MaterialModel.php.html#4">MaterialModel</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#4">UsuarioModel</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#4">ClaseModel</a></td><td class="text-right">56%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#5">ReactivoModel</a></td><td class="text-right">57%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="usuarioModelv1.php.html#4">UsuarioModel</a></td><td class="text-right">1640</td></tr>
+       <tr><td><a href="MaterialModel.php.html#4">MaterialModel</a></td><td class="text-right">420</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#5">ReactivoModel</a></td><td class="text-right">312</td></tr>
+       <tr><td><a href="ClaseModel.php.html#4">ClaseModel</a></td><td class="text-right">85</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="ClaseModel.php.html#66"><abbr title="ClaseModel::registrarReactivosClase">registrarReactivosClase</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#88"><abbr title="ClaseModel::registrarSolicitudFiscalizado">registrarSolicitudFiscalizado</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#119"><abbr title="ClaseModel::obtenerSolicitudesPorUsuario">obtenerSolicitudesPorUsuario</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#149"><abbr title="ClaseModel::obtenerSolicitudes">obtenerSolicitudes</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#10"><abbr title="MaterialModel::getIdMaterial">getIdMaterial</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#14"><abbr title="MaterialModel::setIdMaterial">setIdMaterial</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#18"><abbr title="MaterialModel::getNombre">getNombre</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#22"><abbr title="MaterialModel::setNombre">setNombre</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#26"><abbr title="MaterialModel::getIdTipoMaterial">getIdTipoMaterial</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#30"><abbr title="MaterialModel::setIdTipoMaterial">setIdTipoMaterial</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#34"><abbr title="MaterialModel::getCantidadStock">getCantidadStock</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#38"><abbr title="MaterialModel::setCantidadStock">setCantidadStock</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#42"><abbr title="MaterialModel::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#52"><abbr title="MaterialModel::getAllMaterialesList">getAllMaterialesList</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#75"><abbr title="MaterialModel::agregarMaterial">agregarMaterial</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#99"><abbr title="MaterialModel::obtenerIdTipoMaterial">obtenerIdTipoMaterial</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="MaterialModel.php.html#127"><abbr title="MaterialModel::actualizarMaterial">actualizarMaterial</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#34"><abbr title="ReactivoModel::setIdReactivo">setIdReactivo</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#38"><abbr title="ReactivoModel::getIdReactivo">getIdReactivo</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#42"><abbr title="ReactivoModel::setNombre">setNombre</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#46"><abbr title="ReactivoModel::getNombre">getNombre</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#50"><abbr title="ReactivoModel::setFormulaQuimica">setFormulaQuimica</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#54"><abbr title="ReactivoModel::getFormulaQuimica">getFormulaQuimica</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#58"><abbr title="ReactivoModel::setNumeroCas">setNumeroCas</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#62"><abbr title="ReactivoModel::getNumeroCas">getNumeroCas</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#66"><abbr title="ReactivoModel::setEstadoFisico">setEstadoFisico</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#70"><abbr title="ReactivoModel::getEstadoFisico">getEstadoFisico</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#74"><abbr title="ReactivoModel::setConcentracionPureza">setConcentracionPureza</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#78"><abbr title="ReactivoModel::getConcentracionPureza">getConcentracionPureza</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#82"><abbr title="ReactivoModel::setIdUnidadMedida">setIdUnidadMedida</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#86"><abbr title="ReactivoModel::getIdUnidadMedida">getIdUnidadMedida</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#90"><abbr title="ReactivoModel::setNumeroOnu">setNumeroOnu</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#94"><abbr title="ReactivoModel::getNumeroOnu">getNumeroOnu</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#98"><abbr title="ReactivoModel::setCantidad">setCantidad</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#102"><abbr title="ReactivoModel::getCantidad">getCantidad</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#106"><abbr title="ReactivoModel::setFechaVencimiento">setFechaVencimiento</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#110"><abbr title="ReactivoModel::getFechaVencimiento">getFechaVencimiento</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#114"><abbr title="ReactivoModel::setFechaRecepcion">setFechaRecepcion</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#118"><abbr title="ReactivoModel::getFechaRecepcion">getFechaRecepcion</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#124"><abbr title="ReactivoModel::setEsFiscalizado">setEsFiscalizado</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#128"><abbr title="ReactivoModel::getEsFiscalizado">getEsFiscalizado</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#132"><abbr title="ReactivoModel::setFkIdFpa">setFkIdFpa</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#136"><abbr title="ReactivoModel::getFkIdFpa">getFkIdFpa</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#188"><abbr title="ReactivoModel::actualizarReactivo">actualizarReactivo</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#278"><abbr title="ReactivoModel::eliminarReactivo">eliminarReactivo</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#16"><abbr title="UsuarioModel::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#26"><abbr title="UsuarioModel::setId">setId</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#30"><abbr title="UsuarioModel::getId">getId</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#34"><abbr title="UsuarioModel::setNombre">setNombre</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#38"><abbr title="UsuarioModel::getNombre">getNombre</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#42"><abbr title="UsuarioModel::setApellidos">setApellidos</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#46"><abbr title="UsuarioModel::getApellidos">getApellidos</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#50"><abbr title="UsuarioModel::setCodigoInstitucional">setCodigoInstitucional</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#54"><abbr title="UsuarioModel::getCodigoInstitucional">getCodigoInstitucional</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#58"><abbr title="UsuarioModel::setEmail">setEmail</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#62"><abbr title="UsuarioModel::getEmail">getEmail</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#66"><abbr title="UsuarioModel::setContrasena">setContrasena</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#71"><abbr title="UsuarioModel::setRol">setRol</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#75"><abbr title="UsuarioModel::getRol">getRol</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#79"><abbr title="UsuarioModel::setActivo">setActivo</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#83"><abbr title="UsuarioModel::isActivo">isActivo</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#88"><abbr title="UsuarioModel::verificarCredenciales">verificarCredenciales</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#130"><abbr title="UsuarioModel::obtenerUsuariosConRol">obtenerUsuariosConRol</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#154"><abbr title="UsuarioModel::agregarUsuario">agregarUsuario</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#197"><abbr title="UsuarioModel::find">find</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#211"><abbr title="UsuarioModel::cambiarRol">cambiarRol</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#8"><abbr title="ClaseModel::__construct">__construct</abbr></a></td><td class="text-right">40%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#24"><abbr title="ReactivoModel::__construct">__construct</abbr></a></td><td class="text-right">40%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#41"><abbr title="ClaseModel::registrarClase">registrarClase</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#261"><abbr title="ReactivoModel::obtenerReactivoPorId">obtenerReactivoPorId</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#18"><abbr title="ClaseModel::getAllMaterialesList">getAllMaterialesList</abbr></a></td><td class="text-right">77%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#179"><abbr title="ClaseModel::actualizarEstadoSolicitud2">actualizarEstadoSolicitud2</abbr></a></td><td class="text-right">77%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#337"><abbr title="ReactivoModel::actualizarFechaVencimiento">actualizarFechaVencimiento</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#213"><abbr title="ReactivoModel::obtenerReactivos">obtenerReactivos</abbr></a></td><td class="text-right">81%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#296"><abbr title="ReactivoModel::obtenerReactivosCriticos">obtenerReactivosCriticos</abbr></a></td><td class="text-right">81%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#238"><abbr title="ReactivoModel::obtenerPorFiscalizado">obtenerPorFiscalizado</abbr></a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="ClaseModel.php.html#54"><abbr title="ClaseModel::registrarMaterialesClase">registrarMaterialesClase</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#353"><abbr title="ReactivoModel::actualizarCantidad">actualizarCantidad</abbr></a></td><td class="text-right">85%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="usuarioModelv1.php.html#154"><abbr title="UsuarioModel::agregarUsuario">agregarUsuario</abbr></a></td><td class="text-right">110</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#88"><abbr title="UsuarioModel::verificarCredenciales">verificarCredenciales</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="ClaseModel.php.html#66"><abbr title="ClaseModel::registrarReactivosClase">registrarReactivosClase</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="MaterialModel.php.html#99"><abbr title="MaterialModel::obtenerIdTipoMaterial">obtenerIdTipoMaterial</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="MaterialModel.php.html#127"><abbr title="MaterialModel::actualizarMaterial">actualizarMaterial</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#278"><abbr title="ReactivoModel::eliminarReactivo">eliminarReactivo</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#197"><abbr title="UsuarioModel::find">find</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#211"><abbr title="UsuarioModel::cambiarRol">cambiarRol</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="ClaseModel.php.html#88"><abbr title="ClaseModel::registrarSolicitudFiscalizado">registrarSolicitudFiscalizado</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="MaterialModel.php.html#42"><abbr title="MaterialModel::__construct">__construct</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="MaterialModel.php.html#52"><abbr title="MaterialModel::getAllMaterialesList">getAllMaterialesList</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="MaterialModel.php.html#75"><abbr title="MaterialModel::agregarMaterial">agregarMaterial</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#188"><abbr title="ReactivoModel::actualizarReactivo">actualizarReactivo</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#16"><abbr title="UsuarioModel::__construct">__construct</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="usuarioModelv1.php.html#130"><abbr title="UsuarioModel::obtenerUsuariosConRol">obtenerUsuariosConRol</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#213"><abbr title="ReactivoModel::obtenerReactivos">obtenerReactivos</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#296"><abbr title="ReactivoModel::obtenerReactivosCriticos">obtenerReactivosCriticos</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="ClaseModel.php.html#54"><abbr title="ClaseModel::registrarMaterialesClase">registrarMaterialesClase</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#261"><abbr title="ReactivoModel::obtenerReactivoPorId">obtenerReactivoPorId</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="ClaseModel.php.html#179"><abbr title="ClaseModel::actualizarEstadoSolicitud2">actualizarEstadoSolicitud2</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#337"><abbr title="ReactivoModel::actualizarFechaVencimiento">actualizarFechaVencimiento</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#238"><abbr title="ReactivoModel::obtenerPorFiscalizado">obtenerPorFiscalizado</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="ClaseModel.php.html#8"><abbr title="ClaseModel::__construct">__construct</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#24"><abbr title="ReactivoModel::__construct">__construct</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="ClaseModel.php.html#41"><abbr title="ClaseModel::registrarClase">registrarClase</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="ClaseModel.php.html#18"><abbr title="ClaseModel::getAllMaterialesList">getAllMaterialesList</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="ReactivoModel.php.html#353"><abbr title="ReactivoModel::actualizarCantidad">actualizarCantidad</abbr></a></td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 11.0.9</a> using <a href="https://www.php.net/" target="_top">PHP 8.3.22</a> and <a href="https://phpunit.de/">PHPUnit 11.5.22</a> at Sat Jun 7 16:43:47 UTC 2025.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="_js/jquery.min.js?v=11.0.9" type="text/javascript"></script>
+  <script src="_js/d3.min.js?v=11.0.9" type="text/javascript"></script>
+  <script src="_js/nv.d3.min.js?v=11.0.9" type="text/javascript"></script>
+  <script type="text/javascript">
+$(document).ready(function() {
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#classCoverageDistribution svg')
+      .datum(getCoverageDistributionData([2,0,0,0,0,0,2,0,0,0,0,0], "Class Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#methodCoverageDistribution svg')
+      .datum(getCoverageDistributionData([66,0,0,0,0,2,0,1,3,6,1,5], "Method Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getCoverageDistributionData(data, label) {
+    var labels = [
+      '0%',
+      '0-10%',
+      '10-20%',
+      '20-30%',
+      '30-40%',
+      '40-50%',
+      '50-60%',
+      '60-70%',
+      '70-80%',
+      '80-90%',
+      '90-100%',
+      '100%'
+    ];
+    var values = [];
+    $.each(labels, function(key) {
+      values.push({x: labels[key], y: data[key]});
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Cyclomatic Complexity');
+
+    d3.select('#classComplexity svg')
+      .datum(getComplexityData([[56.79012345679012,27,"<a href=\"ClaseModel.php.html#4\">ClaseModel<\/a>"],[0,20,"<a href=\"MaterialModel.php.html#4\">MaterialModel<\/a>"],[57.71812080536913,58,"<a href=\"ReactivoModel.php.html#5\">ReactivoModel<\/a>"],[0,40,"<a href=\"usuarioModelv1.php.html#4\">UsuarioModel<\/a>"]], 'Class Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Method Complexity');
+
+    d3.select('#methodComplexity svg')
+      .datum(getComplexityData([[40,2,"<a href=\"ClaseModel.php.html#8\">ClaseModel::__construct<\/a>"],[77.77777777777779,2,"<a href=\"ClaseModel.php.html#18\">ClaseModel::getAllMaterialesList<\/a>"],[66.66666666666666,2,"<a href=\"ClaseModel.php.html#41\">ClaseModel::registrarClase<\/a>"],[85.71428571428571,4,"<a href=\"ClaseModel.php.html#54\">ClaseModel::registrarMaterialesClase<\/a>"],[0,4,"<a href=\"ClaseModel.php.html#66\">ClaseModel::registrarReactivosClase<\/a>"],[100,3,"<a href=\"ClaseModel.php.html#78\">ClaseModel::esFiscalizado<\/a>"],[0,2,"<a href=\"ClaseModel.php.html#88\">ClaseModel::registrarSolicitudFiscalizado<\/a>"],[100,2,"<a href=\"ClaseModel.php.html#101\">ClaseModel::obtenerNombreReactivo<\/a>"],[100,1,"<a href=\"ClaseModel.php.html#112\">ClaseModel::obtenerClasesPorUsuario<\/a>"],[0,1,"<a href=\"ClaseModel.php.html#119\">ClaseModel::obtenerSolicitudesPorUsuario<\/a>"],[0,1,"<a href=\"ClaseModel.php.html#149\">ClaseModel::obtenerSolicitudes<\/a>"],[77.77777777777779,3,"<a href=\"ClaseModel.php.html#179\">ClaseModel::actualizarEstadoSolicitud2<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#10\">MaterialModel::getIdMaterial<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#14\">MaterialModel::setIdMaterial<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#18\">MaterialModel::getNombre<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#22\">MaterialModel::setNombre<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#26\">MaterialModel::getIdTipoMaterial<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#30\">MaterialModel::setIdTipoMaterial<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#34\">MaterialModel::getCantidadStock<\/a>"],[0,1,"<a href=\"MaterialModel.php.html#38\">MaterialModel::setCantidadStock<\/a>"],[0,2,"<a href=\"MaterialModel.php.html#42\">MaterialModel::__construct<\/a>"],[0,2,"<a href=\"MaterialModel.php.html#52\">MaterialModel::getAllMaterialesList<\/a>"],[0,2,"<a href=\"MaterialModel.php.html#75\">MaterialModel::agregarMaterial<\/a>"],[0,3,"<a href=\"MaterialModel.php.html#99\">MaterialModel::obtenerIdTipoMaterial<\/a>"],[0,3,"<a href=\"MaterialModel.php.html#127\">MaterialModel::actualizarMaterial<\/a>"],[40,2,"<a href=\"ReactivoModel.php.html#24\">ReactivoModel::__construct<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#34\">ReactivoModel::setIdReactivo<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#38\">ReactivoModel::getIdReactivo<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#42\">ReactivoModel::setNombre<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#46\">ReactivoModel::getNombre<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#50\">ReactivoModel::setFormulaQuimica<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#54\">ReactivoModel::getFormulaQuimica<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#58\">ReactivoModel::setNumeroCas<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#62\">ReactivoModel::getNumeroCas<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#66\">ReactivoModel::setEstadoFisico<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#70\">ReactivoModel::getEstadoFisico<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#74\">ReactivoModel::setConcentracionPureza<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#78\">ReactivoModel::getConcentracionPureza<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#82\">ReactivoModel::setIdUnidadMedida<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#86\">ReactivoModel::getIdUnidadMedida<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#90\">ReactivoModel::setNumeroOnu<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#94\">ReactivoModel::getNumeroOnu<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#98\">ReactivoModel::setCantidad<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#102\">ReactivoModel::getCantidad<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#106\">ReactivoModel::setFechaVencimiento<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#110\">ReactivoModel::getFechaVencimiento<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#114\">ReactivoModel::setFechaRecepcion<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#118\">ReactivoModel::getFechaRecepcion<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#124\">ReactivoModel::setEsFiscalizado<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#128\">ReactivoModel::getEsFiscalizado<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#132\">ReactivoModel::setFkIdFpa<\/a>"],[0,1,"<a href=\"ReactivoModel.php.html#136\">ReactivoModel::getFkIdFpa<\/a>"],[91.30434782608695,2,"<a href=\"ReactivoModel.php.html#140\">ReactivoModel::crearReactivo<\/a>"],[0,2,"<a href=\"ReactivoModel.php.html#188\">ReactivoModel::actualizarReactivo<\/a>"],[81.25,5,"<a href=\"ReactivoModel.php.html#213\">ReactivoModel::obtenerReactivos<\/a>"],[84.61538461538461,3,"<a href=\"ReactivoModel.php.html#238\">ReactivoModel::obtenerPorFiscalizado<\/a>"],[72.72727272727273,3,"<a href=\"ReactivoModel.php.html#261\">ReactivoModel::obtenerReactivoPorId<\/a>"],[0,3,"<a href=\"ReactivoModel.php.html#278\">ReactivoModel::eliminarReactivo<\/a>"],[81.25,5,"<a href=\"ReactivoModel.php.html#296\">ReactivoModel::obtenerReactivosCriticos<\/a>"],[100,1,"<a href=\"ReactivoModel.php.html#328\">ReactivoModel::buscarFichaTecnica<\/a>"],[100,1,"<a href=\"ReactivoModel.php.html#333\">ReactivoModel::buscarFichaSeguridad<\/a>"],[80,3,"<a href=\"ReactivoModel.php.html#337\">ReactivoModel::actualizarFechaVencimiento<\/a>"],[85.71428571428571,2,"<a href=\"ReactivoModel.php.html#353\">ReactivoModel::actualizarCantidad<\/a>"],[0,2,"<a href=\"usuarioModelv1.php.html#16\">UsuarioModel::__construct<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#26\">UsuarioModel::setId<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#30\">UsuarioModel::getId<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#34\">UsuarioModel::setNombre<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#38\">UsuarioModel::getNombre<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#42\">UsuarioModel::setApellidos<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#46\">UsuarioModel::getApellidos<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#50\">UsuarioModel::setCodigoInstitucional<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#54\">UsuarioModel::getCodigoInstitucional<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#58\">UsuarioModel::setEmail<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#62\">UsuarioModel::getEmail<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#66\">UsuarioModel::setContrasena<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#71\">UsuarioModel::setRol<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#75\">UsuarioModel::getRol<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#79\">UsuarioModel::setActivo<\/a>"],[0,1,"<a href=\"usuarioModelv1.php.html#83\">UsuarioModel::isActivo<\/a>"],[0,5,"<a href=\"usuarioModelv1.php.html#88\">UsuarioModel::verificarCredenciales<\/a>"],[0,2,"<a href=\"usuarioModelv1.php.html#130\">UsuarioModel::obtenerUsuariosConRol<\/a>"],[0,10,"<a href=\"usuarioModelv1.php.html#154\">UsuarioModel::agregarUsuario<\/a>"],[0,3,"<a href=\"usuarioModelv1.php.html#197\">UsuarioModel::find<\/a>"],[0,3,"<a href=\"usuarioModelv1.php.html#211\">UsuarioModel::cambiarRol<\/a>"]], 'Method Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getComplexityData(data, label) {
+    var values = [];
+    $.each(data, function(key) {
+      var value = Math.round(data[key][0]*100) / 100;
+      values.push({
+        x: value,
+        y: data[key][1],
+        class: data[key][2],
+        size: 0.05,
+        shape: 'diamond'
+      });
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+});
+  </script>
+ </body>
+</html>

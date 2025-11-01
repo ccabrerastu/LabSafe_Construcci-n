@@ -1,0 +1,26 @@
+{
+  "name": "07-implementacion-de-codigo-g04_cabrera_malaga",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CENTAURO-2024/07-implementacion-de-codigo-g04_cabrera_malaga.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CENTAURO-2024/07-implementacion-de-codigo-g04_cabrera_malaga/issues"
+  },
+  "homepage": "https://github.com/CENTAURO-2024/07-implementacion-de-codigo-g04_cabrera_malaga#readme",
+  "devDependencies": {
+    "cypress": "^14.4.1"
+  }
+}
